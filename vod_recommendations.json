@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "region": "PL",
-  "generatedAt": "2026-12-21T11:39:54Z",
+  "generatedAt": "2026-12-22T11:15:39Z",
   "source": "TMDB",
   "newnessPolicy": "Last 30 calendar days: production or season premiere. VOD addition dates are not verified.",
   "newMovies": [
@@ -18,8 +18,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
-      "rating": 5.708,
-      "voteCount": 12,
+      "rating": 5.971,
+      "voteCount": 17,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -48,8 +48,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
-      "rating": 4.438,
-      "voteCount": 16,
+      "rating": 5.1,
+      "voteCount": 22,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia"
@@ -136,8 +136,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-      "rating": 3.923,
-      "voteCount": 13,
+      "rating": 4.357,
+      "voteCount": 14,
       "ratingSource": "TMDB",
       "genres": [
         "Akcja",
@@ -166,8 +166,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "rating": 7.738,
-      "voteCount": 42,
+      "rating": 7.849,
+      "voteCount": 53,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -224,8 +224,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
-      "rating": 6.545,
-      "voteCount": 11,
+      "rating": 6.846,
+      "voteCount": 13,
       "ratingSource": "TMDB",
       "genres": [
         "Dokumentalny"
@@ -282,8 +282,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
-      "rating": 6.9,
-      "voteCount": 21,
+      "rating": 7.068,
+      "voteCount": 22,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -310,10 +310,10 @@
       "newnessDate": "2026-12-14",
       "newnessBasis": "production_release_date",
       "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
-      "rating": 7.1,
-      "voteCount": 4,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
+      "rating": 6.9,
+      "voteCount": 5,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -341,8 +341,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/rJ7pQwCfPs918xwI8kOCDeh6OZh.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/rJ7pQwCfPs918xwI8kOCDeh6OZh.jpg",
-      "rating": 6.2,
-      "voteCount": 219,
+      "rating": 6.181,
+      "voteCount": 232,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia"
@@ -370,8 +370,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "rating": 7.9,
-      "voteCount": 278,
+      "rating": 7.898,
+      "voteCount": 299,
       "ratingSource": "TMDB",
       "genres": [
         "Tajemnica",
@@ -398,8 +398,8 @@
       "newnessDate": "2026-12-11",
       "newnessBasis": "production_release_date",
       "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
       "rating": 7.7,
       "voteCount": 5,
       "ratingSource": "TMDB",
@@ -429,8 +429,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
-      "rating": 6.577,
-      "voteCount": 52,
+      "rating": 6.455,
+      "voteCount": 55,
       "ratingSource": "TMDB",
       "genres": [
         "Akcja",
@@ -459,8 +459,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
-      "rating": 7.8,
-      "voteCount": 18,
+      "rating": 7.7,
+      "voteCount": 20,
       "ratingSource": "TMDB",
       "genres": [
         "Romans",
@@ -519,8 +519,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "rating": 6.075,
-      "voteCount": 147,
+      "rating": 6.074,
+      "voteCount": 148,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -593,6 +593,33 @@
       "availabilityRegion": "PL",
       "source": "TMDB",
       "url": "https://www.themoviedb.org/movie/1824685",
+      "vodAddedAt": null,
+      "vodAdditionVerified": false
+    },
+    {
+      "kind": "movie",
+      "tmdbId": 1862389,
+      "title": "The Muppets Yule Log",
+      "originalTitle": "The Muppets Yule Log",
+      "description": "",
+      "releaseDate": "2026-12-04",
+      "seasonReleaseDate": null,
+      "newnessDate": "2026-12-04",
+      "newnessBasis": "production_release_date",
+      "year": "2026",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/hOOs4iKct8IgfxhRw4F7gj9P8EY.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/hOOs4iKct8IgfxhRw4F7gj9P8EY.jpg",
+      "rating": 0.0,
+      "voteCount": 0,
+      "ratingSource": "TMDB",
+      "genres": [],
+      "trailerYoutubeKey": null,
+      "providers": [
+        "Disney+"
+      ],
+      "availabilityRegion": "PL",
+      "source": "TMDB",
+      "url": "https://www.themoviedb.org/movie/1862389",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     },
@@ -728,8 +755,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/FDnz4NWOE4VIYgSqh7j9CAzFv4.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/FDnz4NWOE4VIYgSqh7j9CAzFv4.jpg",
-      "rating": 7.854,
-      "voteCount": 171,
+      "rating": 7.886,
+      "voteCount": 219,
       "ratingSource": "TMDB",
       "genres": [
         "Animacja",
@@ -758,8 +785,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/qUnIcmPBi2p7ljaBoXqftsslbti.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/qUnIcmPBi2p7ljaBoXqftsslbti.jpg",
-      "rating": 6.522,
-      "voteCount": 463,
+      "rating": 6.5,
+      "voteCount": 477,
       "ratingSource": "TMDB",
       "genres": [
         "Familijny",
@@ -788,8 +815,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
-      "rating": 6.053,
-      "voteCount": 161,
+      "rating": 6.04,
+      "voteCount": 164,
       "ratingSource": "TMDB",
       "genres": [
         "Romans",
@@ -878,8 +905,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/rcVNIggskAKC26W1dd4U4r8duTz.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/rcVNIggskAKC26W1dd4U4r8duTz.jpg",
-      "rating": 7.317,
-      "voteCount": 60,
+      "rating": 7.238,
+      "voteCount": 63,
       "ratingSource": "TMDB",
       "genres": [
         "Romans",
@@ -937,8 +964,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
-      "rating": 6.616,
-      "voteCount": 212,
+      "rating": 6.569,
+      "voteCount": 217,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -996,7 +1023,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
-      "rating": 7.313,
+      "rating": 7.3,
       "voteCount": 8,
       "ratingSource": "TMDB",
       "genres": [
@@ -1085,7 +1112,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wQwddwtn6aucQbqnkgOyb1mWsxG.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/wQwddwtn6aucQbqnkgOyb1mWsxG.jpg",
-      "rating": 8.875,
+      "rating": 8.9,
       "voteCount": 8,
       "ratingSource": "TMDB",
       "genres": [
@@ -1142,8 +1169,8 @@
       "newnessDate": "2026-11-25",
       "newnessBasis": "production_release_date",
       "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/fB1B9mCeFLRDAH2vPNj9676JkPq.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/fB1B9mCeFLRDAH2vPNj9676JkPq.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/lLP3cDJElOhLsKKPI6GI8P3Fe6.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/lLP3cDJElOhLsKKPI6GI8P3Fe6.jpg",
       "rating": 0.0,
       "voteCount": 0,
       "ratingSource": "TMDB",
@@ -1203,8 +1230,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/lZhG2dkxUEUjMRpMJPWp3MapRrz.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/lZhG2dkxUEUjMRpMJPWp3MapRrz.jpg",
-      "rating": 7.819,
-      "voteCount": 207,
+      "rating": 7.805,
+      "voteCount": 210,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -1261,8 +1288,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
-      "rating": 6.033,
-      "voteCount": 15,
+      "rating": 6.156,
+      "voteCount": 16,
       "ratingSource": "TMDB",
       "genres": [
         "Dokumentalny"
@@ -1319,7 +1346,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
-      "rating": 5.868,
+      "rating": 5.9,
       "voteCount": 38,
       "ratingSource": "TMDB",
       "genres": [
@@ -1410,8 +1437,8 @@
       "year": "2022",
       "posterUrl": "https://image.tmdb.org/t/p/w500/6lacPlstK6mcdu3tYAj5GXmJJZR.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/6lacPlstK6mcdu3tYAj5GXmJJZR.jpg",
-      "rating": 6.5,
-      "voteCount": 46,
+      "rating": 6.468,
+      "voteCount": 47,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -1438,8 +1465,8 @@
       "newnessDate": "2026-12-18",
       "newnessBasis": "season_release_date",
       "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
       "rating": 5.0,
       "voteCount": 2,
       "ratingSource": "TMDB",
@@ -1447,7 +1474,7 @@
         "Animacja",
         "Komedia"
       ],
-      "trailerYoutubeKey": null,
+      "trailerYoutubeKey": "kufMgxRyA9k",
       "providers": [
         "Netflix"
       ],
@@ -1499,8 +1526,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-      "rating": 1.0,
-      "voteCount": 1,
+      "rating": 3.0,
+      "voteCount": 2,
       "ratingSource": "TMDB",
       "genres": [
         "Reality"
@@ -1617,7 +1644,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/6YEFGkfyDTmqJkzM06A95cBoWoT.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/6YEFGkfyDTmqJkzM06A95cBoWoT.jpg",
-      "rating": 5.35,
+      "rating": 5.3,
       "voteCount": 10,
       "ratingSource": "TMDB",
       "genres": [
@@ -1675,8 +1702,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
-      "rating": 6.167,
-      "voteCount": 6,
+      "rating": 6.143,
+      "voteCount": 7,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -1705,7 +1732,7 @@
       "year": "2024",
       "posterUrl": "https://image.tmdb.org/t/p/w500/sF1ltbcXuxjzxGXMa75F1Ro9gER.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/sF1ltbcXuxjzxGXMa75F1Ro9gER.jpg",
-      "rating": 6.574,
+      "rating": 6.565,
       "voteCount": 115,
       "ratingSource": "TMDB",
       "genres": [
@@ -1764,7 +1791,7 @@
       "year": "2018",
       "posterUrl": "https://image.tmdb.org/t/p/w500/5dObN91CjQPUhgQoEMbpmLTtxc8.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/5dObN91CjQPUhgQoEMbpmLTtxc8.jpg",
-      "rating": 7.032,
+      "rating": 7.0,
       "voteCount": 79,
       "ratingSource": "TMDB",
       "genres": [
@@ -1794,8 +1821,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-      "rating": 7.0,
-      "voteCount": 4,
+      "rating": 6.6,
+      "voteCount": 5,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -1880,8 +1907,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-      "rating": 7.9,
-      "voteCount": 18,
+      "rating": 7.8,
+      "voteCount": 20,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -1938,8 +1965,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-      "rating": 7.38,
-      "voteCount": 25,
+      "rating": 7.315,
+      "voteCount": 27,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -2084,8 +2111,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/ksoK5pbjOnxN1DgDowkUSP9iTmn.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/ksoK5pbjOnxN1DgDowkUSP9iTmn.jpg",
-      "rating": 6.3,
-      "voteCount": 15,
+      "rating": 7.105,
+      "voteCount": 19,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -2144,8 +2171,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
-      "rating": 7.6,
-      "voteCount": 20,
+      "rating": 7.429,
+      "voteCount": 21,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -2204,7 +2231,7 @@
       "posterUrl": "https://image.tmdb.org/t/p/w500/wNHmsspHALZ7D9FVdGQU4sxaq85.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/wNHmsspHALZ7D9FVdGQU4sxaq85.jpg",
       "rating": 8.386,
-      "voteCount": 2390,
+      "voteCount": 2393,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -2335,6 +2362,36 @@
       "availabilityRegion": "PL",
       "source": "TMDB",
       "url": "https://www.themoviedb.org/tv/228696",
+      "vodAddedAt": null,
+      "vodAdditionVerified": false
+    },
+    {
+      "kind": "tv",
+      "tmdbId": 33587,
+      "title": "Ranczo",
+      "originalTitle": "Ranczo",
+      "description": "Losy Amerykanki Lucy Wilskiej, która po przyjeździe do małej wioski na Podlasiu dostaje w spadku dworek. Z biegiem czasu jej życie zaczyna się coraz bardziej komplikować.",
+      "releaseDate": "2006-03-05",
+      "seasonReleaseDate": "2026-12-06",
+      "newnessDate": "2026-12-06",
+      "newnessBasis": "season_release_date",
+      "year": "2006",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/uxnjx2QM3BzSSeffcFZHHRHMVaq.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/uxnjx2QM3BzSSeffcFZHHRHMVaq.jpg",
+      "rating": 7.2,
+      "voteCount": 17,
+      "ratingSource": "TMDB",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ],
+      "trailerYoutubeKey": "Eqzf6FZONKE",
+      "providers": [
+        "Netflix"
+      ],
+      "availabilityRegion": "PL",
+      "source": "TMDB",
+      "url": "https://www.themoviedb.org/tv/33587",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     },
@@ -2496,7 +2553,7 @@
       "year": "2019",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wUtoD67q4BnRUwikUbT6M38d5oj.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/wUtoD67q4BnRUwikUbT6M38d5oj.jpg",
-      "rating": 6.565,
+      "rating": 6.6,
       "voteCount": 69,
       "ratingSource": "TMDB",
       "genres": [
@@ -2525,7 +2582,7 @@
       "year": "2022",
       "posterUrl": "https://image.tmdb.org/t/p/w500/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
-      "rating": 7.238,
+      "rating": 7.236,
       "voteCount": 365,
       "ratingSource": "TMDB",
       "genres": [
@@ -2792,8 +2849,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/sLMIjBqpggM0bMTkv4OaM3pY3oN.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/sLMIjBqpggM0bMTkv4OaM3pY3oN.jpg",
-      "rating": 6.1,
-      "voteCount": 52,
+      "rating": 6.2,
+      "voteCount": 54,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -2998,8 +3055,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/pNwAcEul5u7ctPTtiU3vg48hpp4.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/pNwAcEul5u7ctPTtiU3vg48hpp4.jpg",
-      "rating": 6.5,
-      "voteCount": 16,
+      "rating": 6.588,
+      "voteCount": 17,
       "ratingSource": "TMDB",
       "genres": [
         "Dokumentalny",
@@ -3058,8 +3115,8 @@
       "year": "2025",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yWo8QNGADcVRFiWFn0vDE8u9BQS.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/yWo8QNGADcVRFiWFn0vDE8u9BQS.jpg",
-      "rating": 5.3,
-      "voteCount": 35,
+      "rating": 5.306,
+      "voteCount": 36,
       "ratingSource": "TMDB",
       "genres": [
         "Kryminał",
@@ -3072,36 +3129,6 @@
       "availabilityRegion": "PL",
       "source": "TMDB",
       "url": "https://www.themoviedb.org/tv/262899",
-      "vodAddedAt": null,
-      "vodAdditionVerified": false
-    },
-    {
-      "kind": "tv",
-      "tmdbId": 294607,
-      "title": "Trinity",
-      "originalTitle": "Trinity",
-      "description": "Bohaterska oficer marynarki wojennej wchodzi w nowe relacje z sekretarzem obrony i odkrywa sekrety, które wskazują na jego związek z globalnym zagrożeniem.",
-      "releaseDate": "2026-12-01",
-      "seasonReleaseDate": "2026-12-01",
-      "newnessDate": "2026-12-01",
-      "newnessBasis": "season_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "rating": 6.0,
-      "voteCount": 87,
-      "ratingSource": "TMDB",
-      "genres": [
-        "War & Politics",
-        "Dramat"
-      ],
-      "trailerYoutubeKey": "oMeVvhr7GZw",
-      "providers": [
-        "Netflix"
-      ],
-      "availabilityRegion": "PL",
-      "source": "TMDB",
-      "url": "https://www.themoviedb.org/tv/294607",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     }
@@ -3122,8 +3149,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
-      "rating": 5.708,
-      "voteCount": 12,
+      "rating": 5.971,
+      "voteCount": 17,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -3152,8 +3179,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
-      "rating": 4.438,
-      "voteCount": 16,
+      "rating": 5.1,
+      "voteCount": 22,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia"
@@ -3240,8 +3267,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-      "rating": 3.923,
-      "voteCount": 13,
+      "rating": 4.357,
+      "voteCount": 14,
       "ratingSource": "TMDB",
       "genres": [
         "Akcja",
@@ -3270,8 +3297,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "rating": 7.738,
-      "voteCount": 42,
+      "rating": 7.849,
+      "voteCount": 53,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -3328,8 +3355,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
-      "rating": 6.545,
-      "voteCount": 11,
+      "rating": 6.846,
+      "voteCount": 13,
       "ratingSource": "TMDB",
       "genres": [
         "Dokumentalny"
@@ -3386,8 +3413,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
-      "rating": 6.9,
-      "voteCount": 21,
+      "rating": 7.068,
+      "voteCount": 22,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -3414,10 +3441,10 @@
       "newnessDate": "2026-12-14",
       "newnessBasis": "production_release_date",
       "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
-      "rating": 7.1,
-      "voteCount": 4,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
+      "rating": 6.9,
+      "voteCount": 5,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -3445,8 +3472,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/rJ7pQwCfPs918xwI8kOCDeh6OZh.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/rJ7pQwCfPs918xwI8kOCDeh6OZh.jpg",
-      "rating": 6.2,
-      "voteCount": 219,
+      "rating": 6.181,
+      "voteCount": 232,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia"
@@ -3474,8 +3501,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "rating": 7.9,
-      "voteCount": 278,
+      "rating": 7.898,
+      "voteCount": 299,
       "ratingSource": "TMDB",
       "genres": [
         "Tajemnica",
@@ -3502,8 +3529,8 @@
       "newnessDate": "2026-12-11",
       "newnessBasis": "production_release_date",
       "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
       "rating": 7.7,
       "voteCount": 5,
       "ratingSource": "TMDB",
@@ -3533,8 +3560,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
-      "rating": 6.577,
-      "voteCount": 52,
+      "rating": 6.455,
+      "voteCount": 55,
       "ratingSource": "TMDB",
       "genres": [
         "Akcja",
@@ -3563,8 +3590,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
-      "rating": 7.8,
-      "voteCount": 18,
+      "rating": 7.7,
+      "voteCount": 20,
       "ratingSource": "TMDB",
       "genres": [
         "Romans",
@@ -3623,8 +3650,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "rating": 6.075,
-      "voteCount": 147,
+      "rating": 6.074,
+      "voteCount": 148,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -3697,6 +3724,33 @@
       "availabilityRegion": "PL",
       "source": "TMDB",
       "url": "https://www.themoviedb.org/movie/1824685",
+      "vodAddedAt": null,
+      "vodAdditionVerified": false
+    },
+    {
+      "kind": "movie",
+      "tmdbId": 1862389,
+      "title": "The Muppets Yule Log",
+      "originalTitle": "The Muppets Yule Log",
+      "description": "",
+      "releaseDate": "2026-12-04",
+      "seasonReleaseDate": null,
+      "newnessDate": "2026-12-04",
+      "newnessBasis": "production_release_date",
+      "year": "2026",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/hOOs4iKct8IgfxhRw4F7gj9P8EY.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/hOOs4iKct8IgfxhRw4F7gj9P8EY.jpg",
+      "rating": 0.0,
+      "voteCount": 0,
+      "ratingSource": "TMDB",
+      "genres": [],
+      "trailerYoutubeKey": null,
+      "providers": [
+        "Disney+"
+      ],
+      "availabilityRegion": "PL",
+      "source": "TMDB",
+      "url": "https://www.themoviedb.org/movie/1862389",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     },
@@ -3832,8 +3886,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/FDnz4NWOE4VIYgSqh7j9CAzFv4.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/FDnz4NWOE4VIYgSqh7j9CAzFv4.jpg",
-      "rating": 7.854,
-      "voteCount": 171,
+      "rating": 7.886,
+      "voteCount": 219,
       "ratingSource": "TMDB",
       "genres": [
         "Animacja",
@@ -3862,8 +3916,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/qUnIcmPBi2p7ljaBoXqftsslbti.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/qUnIcmPBi2p7ljaBoXqftsslbti.jpg",
-      "rating": 6.522,
-      "voteCount": 463,
+      "rating": 6.5,
+      "voteCount": 477,
       "ratingSource": "TMDB",
       "genres": [
         "Familijny",
@@ -3892,8 +3946,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
-      "rating": 6.053,
-      "voteCount": 161,
+      "rating": 6.04,
+      "voteCount": 164,
       "ratingSource": "TMDB",
       "genres": [
         "Romans",
@@ -3982,8 +4036,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/rcVNIggskAKC26W1dd4U4r8duTz.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/rcVNIggskAKC26W1dd4U4r8duTz.jpg",
-      "rating": 7.317,
-      "voteCount": 60,
+      "rating": 7.238,
+      "voteCount": 63,
       "ratingSource": "TMDB",
       "genres": [
         "Romans",
@@ -4041,8 +4095,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
-      "rating": 6.616,
-      "voteCount": 212,
+      "rating": 6.569,
+      "voteCount": 217,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -4100,7 +4154,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
-      "rating": 7.313,
+      "rating": 7.3,
       "voteCount": 8,
       "ratingSource": "TMDB",
       "genres": [
@@ -4189,7 +4243,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wQwddwtn6aucQbqnkgOyb1mWsxG.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/wQwddwtn6aucQbqnkgOyb1mWsxG.jpg",
-      "rating": 8.875,
+      "rating": 8.9,
       "voteCount": 8,
       "ratingSource": "TMDB",
       "genres": [
@@ -4246,8 +4300,8 @@
       "newnessDate": "2026-11-25",
       "newnessBasis": "production_release_date",
       "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/fB1B9mCeFLRDAH2vPNj9676JkPq.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/fB1B9mCeFLRDAH2vPNj9676JkPq.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/lLP3cDJElOhLsKKPI6GI8P3Fe6.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/lLP3cDJElOhLsKKPI6GI8P3Fe6.jpg",
       "rating": 0.0,
       "voteCount": 0,
       "ratingSource": "TMDB",
@@ -4307,8 +4361,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/lZhG2dkxUEUjMRpMJPWp3MapRrz.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/lZhG2dkxUEUjMRpMJPWp3MapRrz.jpg",
-      "rating": 7.819,
-      "voteCount": 207,
+      "rating": 7.805,
+      "voteCount": 210,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -4365,8 +4419,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
-      "rating": 6.033,
-      "voteCount": 15,
+      "rating": 6.156,
+      "voteCount": 16,
       "ratingSource": "TMDB",
       "genres": [
         "Dokumentalny"
@@ -4423,7 +4477,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
-      "rating": 5.868,
+      "rating": 5.9,
       "voteCount": 38,
       "ratingSource": "TMDB",
       "genres": [
@@ -4514,8 +4568,8 @@
       "year": "2022",
       "posterUrl": "https://image.tmdb.org/t/p/w500/6lacPlstK6mcdu3tYAj5GXmJJZR.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/6lacPlstK6mcdu3tYAj5GXmJJZR.jpg",
-      "rating": 6.5,
-      "voteCount": 46,
+      "rating": 6.468,
+      "voteCount": 47,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -4542,8 +4596,8 @@
       "newnessDate": "2026-12-18",
       "newnessBasis": "season_release_date",
       "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
       "rating": 5.0,
       "voteCount": 2,
       "ratingSource": "TMDB",
@@ -4551,7 +4605,7 @@
         "Animacja",
         "Komedia"
       ],
-      "trailerYoutubeKey": null,
+      "trailerYoutubeKey": "kufMgxRyA9k",
       "providers": [
         "Netflix"
       ],
@@ -4603,8 +4657,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-      "rating": 1.0,
-      "voteCount": 1,
+      "rating": 3.0,
+      "voteCount": 2,
       "ratingSource": "TMDB",
       "genres": [
         "Reality"
@@ -4721,7 +4775,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/6YEFGkfyDTmqJkzM06A95cBoWoT.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/6YEFGkfyDTmqJkzM06A95cBoWoT.jpg",
-      "rating": 5.35,
+      "rating": 5.3,
       "voteCount": 10,
       "ratingSource": "TMDB",
       "genres": [
@@ -4779,8 +4833,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
-      "rating": 6.167,
-      "voteCount": 6,
+      "rating": 6.143,
+      "voteCount": 7,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -4809,7 +4863,7 @@
       "year": "2024",
       "posterUrl": "https://image.tmdb.org/t/p/w500/sF1ltbcXuxjzxGXMa75F1Ro9gER.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/sF1ltbcXuxjzxGXMa75F1Ro9gER.jpg",
-      "rating": 6.574,
+      "rating": 6.565,
       "voteCount": 115,
       "ratingSource": "TMDB",
       "genres": [
@@ -4868,7 +4922,7 @@
       "year": "2018",
       "posterUrl": "https://image.tmdb.org/t/p/w500/5dObN91CjQPUhgQoEMbpmLTtxc8.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/5dObN91CjQPUhgQoEMbpmLTtxc8.jpg",
-      "rating": 7.032,
+      "rating": 7.0,
       "voteCount": 79,
       "ratingSource": "TMDB",
       "genres": [
@@ -4898,8 +4952,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-      "rating": 7.0,
-      "voteCount": 4,
+      "rating": 6.6,
+      "voteCount": 5,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -4984,8 +5038,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-      "rating": 7.9,
-      "voteCount": 18,
+      "rating": 7.8,
+      "voteCount": 20,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -5042,8 +5096,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-      "rating": 7.38,
-      "voteCount": 25,
+      "rating": 7.315,
+      "voteCount": 27,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -5188,8 +5242,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/ksoK5pbjOnxN1DgDowkUSP9iTmn.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/ksoK5pbjOnxN1DgDowkUSP9iTmn.jpg",
-      "rating": 6.3,
-      "voteCount": 15,
+      "rating": 7.105,
+      "voteCount": 19,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -5248,8 +5302,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
-      "rating": 7.6,
-      "voteCount": 20,
+      "rating": 7.429,
+      "voteCount": 21,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -5308,7 +5362,7 @@
       "posterUrl": "https://image.tmdb.org/t/p/w500/wNHmsspHALZ7D9FVdGQU4sxaq85.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/wNHmsspHALZ7D9FVdGQU4sxaq85.jpg",
       "rating": 8.386,
-      "voteCount": 2390,
+      "voteCount": 2393,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -5439,6 +5493,36 @@
       "availabilityRegion": "PL",
       "source": "TMDB",
       "url": "https://www.themoviedb.org/tv/228696",
+      "vodAddedAt": null,
+      "vodAdditionVerified": false
+    },
+    {
+      "kind": "tv",
+      "tmdbId": 33587,
+      "title": "Ranczo",
+      "originalTitle": "Ranczo",
+      "description": "Losy Amerykanki Lucy Wilskiej, która po przyjeździe do małej wioski na Podlasiu dostaje w spadku dworek. Z biegiem czasu jej życie zaczyna się coraz bardziej komplikować.",
+      "releaseDate": "2006-03-05",
+      "seasonReleaseDate": "2026-12-06",
+      "newnessDate": "2026-12-06",
+      "newnessBasis": "season_release_date",
+      "year": "2006",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/uxnjx2QM3BzSSeffcFZHHRHMVaq.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/uxnjx2QM3BzSSeffcFZHHRHMVaq.jpg",
+      "rating": 7.2,
+      "voteCount": 17,
+      "ratingSource": "TMDB",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ],
+      "trailerYoutubeKey": "Eqzf6FZONKE",
+      "providers": [
+        "Netflix"
+      ],
+      "availabilityRegion": "PL",
+      "source": "TMDB",
+      "url": "https://www.themoviedb.org/tv/33587",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     },
@@ -5600,7 +5684,7 @@
       "year": "2019",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wUtoD67q4BnRUwikUbT6M38d5oj.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/wUtoD67q4BnRUwikUbT6M38d5oj.jpg",
-      "rating": 6.565,
+      "rating": 6.6,
       "voteCount": 69,
       "ratingSource": "TMDB",
       "genres": [
@@ -5629,7 +5713,7 @@
       "year": "2022",
       "posterUrl": "https://image.tmdb.org/t/p/w500/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
-      "rating": 7.238,
+      "rating": 7.236,
       "voteCount": 365,
       "ratingSource": "TMDB",
       "genres": [
@@ -5896,8 +5980,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/sLMIjBqpggM0bMTkv4OaM3pY3oN.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/sLMIjBqpggM0bMTkv4OaM3pY3oN.jpg",
-      "rating": 6.1,
-      "voteCount": 52,
+      "rating": 6.2,
+      "voteCount": 54,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -6102,8 +6186,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/pNwAcEul5u7ctPTtiU3vg48hpp4.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/pNwAcEul5u7ctPTtiU3vg48hpp4.jpg",
-      "rating": 6.5,
-      "voteCount": 16,
+      "rating": 6.588,
+      "voteCount": 17,
       "ratingSource": "TMDB",
       "genres": [
         "Dokumentalny",
@@ -6162,8 +6246,8 @@
       "year": "2025",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yWo8QNGADcVRFiWFn0vDE8u9BQS.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/yWo8QNGADcVRFiWFn0vDE8u9BQS.jpg",
-      "rating": 5.3,
-      "voteCount": 35,
+      "rating": 5.306,
+      "voteCount": 36,
       "ratingSource": "TMDB",
       "genres": [
         "Kryminał",
@@ -6176,36 +6260,6 @@
       "availabilityRegion": "PL",
       "source": "TMDB",
       "url": "https://www.themoviedb.org/tv/262899",
-      "vodAddedAt": null,
-      "vodAdditionVerified": false
-    },
-    {
-      "kind": "tv",
-      "tmdbId": 294607,
-      "title": "Trinity",
-      "originalTitle": "Trinity",
-      "description": "Bohaterska oficer marynarki wojennej wchodzi w nowe relacje z sekretarzem obrony i odkrywa sekrety, które wskazują na jego związek z globalnym zagrożeniem.",
-      "releaseDate": "2026-12-01",
-      "seasonReleaseDate": "2026-12-01",
-      "newnessDate": "2026-12-01",
-      "newnessBasis": "season_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "rating": 6.0,
-      "voteCount": 87,
-      "ratingSource": "TMDB",
-      "genres": [
-        "War & Politics",
-        "Dramat"
-      ],
-      "trailerYoutubeKey": "oMeVvhr7GZw",
-      "providers": [
-        "Netflix"
-      ],
-      "availabilityRegion": "PL",
-      "source": "TMDB",
-      "url": "https://www.themoviedb.org/tv/294607",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     }
