@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
   "region": "PL",
-  "generatedAt": "2026-12-31T12:03:53Z",
+  "generatedAt": "2027-01-01T12:27:31Z",
   "source": "TMDB",
   "newnessPolicy": "Last 30 calendar days: production or season premiere. VOD addition dates are not verified.",
   "newMovies": [
     {
       "kind": "movie",
       "tmdbId": 1843733,
-      "title": "The King's Trust",
-      "originalTitle": "The King's Trust",
+      "title": "The Trust",
+      "originalTitle": "The Trust",
       "description": "Aktor Idris Elba i król Karol III rozmawiają o tym, jak organizacja The King’s Trust zmienia życie młodych ludzi w Wielkiej Brytanii i poza nią – jak było i w jego przypadku",
       "releaseDate": "2026-12-26",
       "seasonReleaseDate": null,
@@ -61,33 +61,6 @@
       "availabilityRegion": "PL",
       "source": "TMDB",
       "url": "https://www.themoviedb.org/movie/1579433",
-      "vodAddedAt": null,
-      "vodAdditionVerified": false
-    },
-    {
-      "kind": "movie",
-      "tmdbId": 1890343,
-      "title": "NFL Netflix Gameday: Christmas, Bills vs. Broncos",
-      "originalTitle": "NFL Netflix Gameday: Christmas, Bills vs. Broncos",
-      "description": "",
-      "releaseDate": "2026-12-25",
-      "seasonReleaseDate": null,
-      "newnessDate": "2026-12-25",
-      "newnessBasis": "production_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/rhRwNSZ5I1Effuj1EvQBUoHcieM.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/rhRwNSZ5I1Effuj1EvQBUoHcieM.jpg",
-      "rating": 0.0,
-      "voteCount": 0,
-      "ratingSource": "TMDB",
-      "genres": [],
-      "trailerYoutubeKey": null,
-      "providers": [
-        "Netflix"
-      ],
-      "availabilityRegion": "PL",
-      "source": "TMDB",
-      "url": "https://www.themoviedb.org/movie/1890343",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     },
@@ -167,7 +140,8 @@
       "voteCount": 4,
       "ratingSource": "TMDB",
       "genres": [
-        "Muzyczny"
+        "Muzyczny",
+        "film TV"
       ],
       "trailerYoutubeKey": "LzWsCMgX6Co",
       "providers": [
@@ -192,8 +166,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/ztldH9GR4W9gnddTWnbf0lwPCb5.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/ztldH9GR4W9gnddTWnbf0lwPCb5.jpg",
-      "rating": 5.4,
-      "voteCount": 18,
+      "rating": 5.6,
+      "voteCount": 19,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -251,8 +225,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
-      "rating": 6.25,
-      "voteCount": 40,
+      "rating": 6.268,
+      "voteCount": 41,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -281,7 +255,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
-      "rating": 5.226,
+      "rating": 5.2,
       "voteCount": 31,
       "ratingSource": "TMDB",
       "genres": [
@@ -399,8 +373,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "rating": 7.64,
-      "voteCount": 114,
+      "rating": 7.667,
+      "voteCount": 117,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -515,7 +489,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
-      "rating": 7.093,
+      "rating": 7.1,
       "voteCount": 43,
       "ratingSource": "TMDB",
       "genres": [
@@ -563,9 +537,9 @@
     {
       "kind": "movie",
       "tmdbId": 1822888,
-      "title": "The Chosen: The Three Kings",
+      "title": "The Chosen: Trzej Królowie",
       "originalTitle": "The Chosen: The Three Kings",
-      "description": "",
+      "description": "Trzej władcy ze Wschodu podążają za proroczą gwiazdą, aby oddać hołd królowi-dziecku, a następnie ryzykują gniew Heroda, aby go chronić.",
       "releaseDate": "2026-12-14",
       "seasonReleaseDate": null,
       "newnessDate": "2026-12-14",
@@ -573,7 +547,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
-      "rating": 6.722,
+      "rating": 6.7,
       "voteCount": 18,
       "ratingSource": "TMDB",
       "genres": [
@@ -602,8 +576,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/rJ7pQwCfPs918xwI8kOCDeh6OZh.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/rJ7pQwCfPs918xwI8kOCDeh6OZh.jpg",
-      "rating": 6.337,
-      "voteCount": 319,
+      "rating": 6.317,
+      "voteCount": 325,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia"
@@ -631,8 +605,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "rating": 7.774,
-      "voteCount": 492,
+      "rating": 7.763,
+      "voteCount": 504,
       "ratingSource": "TMDB",
       "genres": [
         "Tajemnica",
@@ -661,8 +635,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
-      "rating": 6.3,
-      "voteCount": 12,
+      "rating": 5.846,
+      "voteCount": 13,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia"
@@ -690,8 +664,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/fR77wa1CY29tC4OjoLfhdI8LqcM.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/fR77wa1CY29tC4OjoLfhdI8LqcM.jpg",
-      "rating": 6.154,
-      "voteCount": 78,
+      "rating": 6.163,
+      "voteCount": 80,
       "ratingSource": "TMDB",
       "genres": [
         "Akcja",
@@ -720,8 +694,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
-      "rating": 7.4,
-      "voteCount": 23,
+      "rating": 7.5,
+      "voteCount": 24,
       "ratingSource": "TMDB",
       "genres": [
         "Romans",
@@ -780,8 +754,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "rating": 6.0,
-      "voteCount": 168,
+      "rating": 6.023,
+      "voteCount": 172,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -1061,99 +1035,126 @@
       "url": "https://www.themoviedb.org/movie/1818957",
       "vodAddedAt": null,
       "vodAdditionVerified": false
-    },
+    }
+  ],
+  "newSeries": [
     {
-      "kind": "movie",
-      "tmdbId": 940009,
-      "title": "Ray Gunn",
-      "originalTitle": "Ray Gunn",
-      "description": "W retrofuturystycznym mieście prywatny detektyw Raymond Gunn zostaje wciągnięty w sprawę, w której pojawiają się kosmici, zagadkowe morderstwo oraz gwiazda znana jako Venus Nova.",
-      "releaseDate": "2026-12-02",
-      "seasonReleaseDate": null,
-      "newnessDate": "2026-12-02",
-      "newnessBasis": "production_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/FDnz4NWOE4VIYgSqh7j9CAzFv4.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/FDnz4NWOE4VIYgSqh7j9CAzFv4.jpg",
-      "rating": 7.8,
-      "voteCount": 556,
+      "kind": "tv",
+      "tmdbId": 1549,
+      "title": "WWE Friday Night SmackDown",
+      "originalTitle": "WWE Friday Night SmackDown",
+      "description": "",
+      "releaseDate": "1999-04-29",
+      "seasonReleaseDate": "2027-01-01",
+      "newnessDate": "2027-01-01",
+      "newnessBasis": "season_release_date",
+      "year": "1999",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+      "rating": 7.4,
+      "voteCount": 199,
       "ratingSource": "TMDB",
       "genres": [
-        "Animacja",
-        "Sci-Fi"
+        "Reality"
       ],
-      "trailerYoutubeKey": "oAmCTknTA6I",
+      "trailerYoutubeKey": null,
       "providers": [
         "Netflix"
       ],
       "availabilityRegion": "PL",
       "source": "TMDB",
-      "url": "https://www.themoviedb.org/movie/940009",
+      "url": "https://www.themoviedb.org/tv/1549",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     },
     {
-      "kind": "movie",
-      "tmdbId": 1137888,
-      "title": "Facet z workiem",
-      "originalTitle": "The Man with the Bag",
-      "description": "Czerwony worek Świętego Mikołaja zostaje skradziony przez zbuntowaną i obrażoną elfkę. Boże Narodzenie staje pod znakiem zapytania. Najważniejsza noc w roku zbliża się nieubłaganie, więc Mikołaj werbuje włamywacza z listy niegrzecznych dzieci, który - z niewielką pomocą elfów i reniferów - zbiera ekipę utalentowanych złodziei, by przeprowadzić najbardziej nieoczekiwany skok w życiu.",
-      "releaseDate": "2026-12-02",
-      "seasonReleaseDate": null,
-      "newnessDate": "2026-12-02",
-      "newnessBasis": "production_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/qUnIcmPBi2p7ljaBoXqftsslbti.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/qUnIcmPBi2p7ljaBoXqftsslbti.jpg",
-      "rating": 6.421,
-      "voteCount": 605,
+      "kind": "tv",
+      "tmdbId": 217745,
+      "title": "LOL : Qui rira le dernier ?",
+      "originalTitle": "LOL : Qui rira le dernier ?",
+      "description": "",
+      "releaseDate": "2023-01-05",
+      "seasonReleaseDate": "2027-01-01",
+      "newnessDate": "2027-01-01",
+      "newnessBasis": "season_release_date",
+      "year": "2023",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/fEjDxv11H3miUB2Q9nJJiuYbV8G.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/fEjDxv11H3miUB2Q9nJJiuYbV8G.jpg",
+      "rating": 6.2,
+      "voteCount": 8,
       "ratingSource": "TMDB",
       "genres": [
-        "Familijny",
+        "Reality",
         "Komedia"
       ],
-      "trailerYoutubeKey": "JfZ7rKknJBo",
+      "trailerYoutubeKey": null,
       "providers": [
         "Prime Video"
       ],
       "availabilityRegion": "PL",
       "source": "TMDB",
-      "url": "https://www.themoviedb.org/movie/1137888",
+      "url": "https://www.themoviedb.org/tv/217745",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     },
     {
-      "kind": "movie",
-      "tmdbId": 1588626,
-      "title": "Miłość na święta",
-      "originalTitle": "In a Holidaze",
-      "description": "Święta to najcudowniejszy czas w roku... ale nie dla Maelyn Jones. Mieszka z rodzicami, nienawidzi swojej beznadziejnej pracy i właśnie popełniła romantyczną gafę o epickich rozmiarach. Podczas świątecznej podróży do ulubionej, zaśnieżonej chatki swojej rodziny w Utah, błaga wszechświat, aby pomógł jej odnaleźć szczęście, co skutkuje świąteczną pętlą czasu, z której nie może się wydostać.",
-      "releaseDate": "2026-12-02",
-      "seasonReleaseDate": null,
-      "newnessDate": "2026-12-02",
-      "newnessBasis": "production_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
-      "rating": 5.985,
-      "voteCount": 204,
+      "kind": "tv",
+      "tmdbId": 243200,
+      "title": "Zwierz",
+      "originalTitle": "Animal",
+      "description": "Spłukany weterynarz Antón zaczyna pracę w ekskluzywnym sklepie zoologicznym. Czy dogadzając rozpieszczonym psiaczkom, nie zatęskni za leczeniem wiejskich zwierząt?",
+      "releaseDate": "2025-10-03",
+      "seasonReleaseDate": "2027-01-01",
+      "newnessDate": "2027-01-01",
+      "newnessBasis": "season_release_date",
+      "year": "2025",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/pbEq1EDqkciA3DR2UIh31NJi7A8.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/pbEq1EDqkciA3DR2UIh31NJi7A8.jpg",
+      "rating": 6.682,
+      "voteCount": 66,
       "ratingSource": "TMDB",
       "genres": [
-        "Romans",
         "Komedia"
       ],
-      "trailerYoutubeKey": "5f1H5Rk9l4o",
+      "trailerYoutubeKey": "UQI8Ac7OJEA",
       "providers": [
         "Netflix"
       ],
       "availabilityRegion": "PL",
       "source": "TMDB",
-      "url": "https://www.themoviedb.org/movie/1588626",
+      "url": "https://www.themoviedb.org/tv/243200",
       "vodAddedAt": null,
       "vodAdditionVerified": false
-    }
-  ],
-  "newSeries": [
+    },
+    {
+      "kind": "tv",
+      "tmdbId": 286867,
+      "title": "Too Hot to handle: Włochy",
+      "originalTitle": "Too Hot to Handle: Italia",
+      "description": "Grupa atrakcyjnych Włochów trafia do raju, gdzie czekają na nich imprezy i romanse. Ale by wygrać 100 000 euro, muszą się obyć bez tego, co lubią najbardziej",
+      "releaseDate": "2025-07-18",
+      "seasonReleaseDate": "2027-01-01",
+      "newnessDate": "2027-01-01",
+      "newnessBasis": "season_release_date",
+      "year": "2025",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/9lwOrrrKoj9aGQmWzih1C8XRk1B.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/9lwOrrrKoj9aGQmWzih1C8XRk1B.jpg",
+      "rating": 7.2,
+      "voteCount": 14,
+      "ratingSource": "TMDB",
+      "genres": [
+        "Reality"
+      ],
+      "trailerYoutubeKey": "ySuH9sAsVLA",
+      "providers": [
+        "Netflix"
+      ],
+      "availabilityRegion": "PL",
+      "source": "TMDB",
+      "url": "https://www.themoviedb.org/tv/286867",
+      "vodAddedAt": null,
+      "vodAdditionVerified": false
+    },
     {
       "kind": "tv",
       "tmdbId": 61833,
@@ -1343,8 +1344,8 @@
       "year": "2025",
       "posterUrl": "https://image.tmdb.org/t/p/w500/dJDrH6O8ei4Sw4YFgIqmkGnjKre.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/dJDrH6O8ei4Sw4YFgIqmkGnjKre.jpg",
-      "rating": 6.6,
-      "voteCount": 159,
+      "rating": 6.666,
+      "voteCount": 160,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -1391,35 +1392,6 @@
     },
     {
       "kind": "tv",
-      "tmdbId": 339979,
-      "title": "Fixer Upper: Chip Bought a Mansion",
-      "originalTitle": "Fixer Upper: Chip Bought a Mansion",
-      "description": "",
-      "releaseDate": "2026-12-27",
-      "seasonReleaseDate": "2026-12-27",
-      "newnessDate": "2026-12-27",
-      "newnessBasis": "season_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/g876FH5fHz3aRBOpmpixZm0KRzJ.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/g876FH5fHz3aRBOpmpixZm0KRzJ.jpg",
-      "rating": 0.0,
-      "voteCount": 0,
-      "ratingSource": "TMDB",
-      "genres": [
-        "Reality"
-      ],
-      "trailerYoutubeKey": null,
-      "providers": [
-        "HBO Max"
-      ],
-      "availabilityRegion": "PL",
-      "source": "TMDB",
-      "url": "https://www.themoviedb.org/tv/339979",
-      "vodAddedAt": null,
-      "vodAdditionVerified": false
-    },
-    {
-      "kind": "tv",
       "tmdbId": 343816,
       "title": "Animal Oddballs",
       "originalTitle": "Animal Oddballs",
@@ -1460,8 +1432,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/hVEhaKM9YBFqGfTILskAM9hYai5.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/hVEhaKM9YBFqGfTILskAM9hYai5.jpg",
-      "rating": 7.9,
-      "voteCount": 411,
+      "rating": 7.883,
+      "voteCount": 418,
       "ratingSource": "TMDB",
       "genres": [
         "Sci-Fi & Fantasy",
@@ -1490,8 +1462,8 @@
       "year": "2020",
       "posterUrl": "https://image.tmdb.org/t/p/w500/4aPapeN3nuCw4scCycKLgeL9NDg.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/4aPapeN3nuCw4scCycKLgeL9NDg.jpg",
-      "rating": 7.515,
-      "voteCount": 1650,
+      "rating": 7.5,
+      "voteCount": 1652,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -1580,8 +1552,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "rating": 8.3,
-      "voteCount": 36,
+      "rating": 8.324,
+      "voteCount": 37,
       "ratingSource": "TMDB",
       "genres": [
         "Kryminał",
@@ -1728,8 +1700,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
-      "rating": 7.0,
-      "voteCount": 2,
+      "rating": 8.0,
+      "voteCount": 3,
       "ratingSource": "TMDB",
       "genres": [
         "Reality"
@@ -1934,8 +1906,8 @@
       "year": "2024",
       "posterUrl": "https://image.tmdb.org/t/p/w500/4gGZaohnqkR3WoHQXNq6Dfw9qfI.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/4gGZaohnqkR3WoHQXNq6Dfw9qfI.jpg",
-      "rating": 7.3,
-      "voteCount": 275,
+      "rating": 7.232,
+      "voteCount": 276,
       "ratingSource": "TMDB",
       "genres": [
         "Reality"
@@ -2109,7 +2081,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-      "rating": 8.065,
+      "rating": 8.032,
       "voteCount": 31,
       "ratingSource": "TMDB",
       "genres": [
@@ -2167,8 +2139,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-      "rating": 7.0,
-      "voteCount": 42,
+      "rating": 6.953,
+      "voteCount": 43,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -2255,8 +2227,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
-      "rating": 5.9,
-      "voteCount": 8,
+      "rating": 6.167,
+      "voteCount": 9,
       "ratingSource": "TMDB",
       "genres": [
         "Dokumentalny"
@@ -2284,7 +2256,7 @@
       "year": "2024",
       "posterUrl": "https://image.tmdb.org/t/p/w500/h1X7VtPppkZpx7eLeyyHpacaDo8.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/h1X7VtPppkZpx7eLeyyHpacaDo8.jpg",
-      "rating": 8.3,
+      "rating": 8.268,
       "voteCount": 713,
       "ratingSource": "TMDB",
       "genres": [
@@ -2432,8 +2404,8 @@
       "year": "2021",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wNHmsspHALZ7D9FVdGQU4sxaq85.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/wNHmsspHALZ7D9FVdGQU4sxaq85.jpg",
-      "rating": 8.4,
-      "voteCount": 2417,
+      "rating": 8.388,
+      "voteCount": 2421,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -2520,8 +2492,8 @@
       "year": "2016",
       "posterUrl": "https://image.tmdb.org/t/p/w500/8H5TV9LPFcLMmqfhJVG2VS8r7v6.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/8H5TV9LPFcLMmqfhJVG2VS8r7v6.jpg",
-      "rating": 8.1,
-      "voteCount": 222,
+      "rating": 8.11,
+      "voteCount": 223,
       "ratingSource": "TMDB",
       "genres": [
         "Kryminał",
@@ -2725,8 +2697,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/k6AVxnH85VC2EpAYfl1fMC8A2yl.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/k6AVxnH85VC2EpAYfl1fMC8A2yl.jpg",
-      "rating": 6.9,
-      "voteCount": 9,
+      "rating": 7.0,
+      "voteCount": 10,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -2755,8 +2727,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
-      "rating": 7.5,
-      "voteCount": 4,
+      "rating": 8.0,
+      "voteCount": 5,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -2827,95 +2799,6 @@
       "availabilityRegion": "PL",
       "source": "TMDB",
       "url": "https://www.themoviedb.org/tv/157061",
-      "vodAddedAt": null,
-      "vodAdditionVerified": false
-    },
-    {
-      "kind": "tv",
-      "tmdbId": 233732,
-      "title": "Cała miłość naszych serc",
-      "originalTitle": "Jo Bachay Hain Sang Samait Lo",
-      "description": "Trzy pokolenia par, których szczęście determinują przeszłe wybory, szukają miłości, rozwiązują problemy małżeńskie i konfrontują się z oczekiwaniami najbliższych.",
-      "releaseDate": "2026-12-04",
-      "seasonReleaseDate": "2026-12-04",
-      "newnessDate": "2026-12-04",
-      "newnessBasis": "season_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/4s67urgzQmFGt1h09m9slwLzdyc.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/4s67urgzQmFGt1h09m9slwLzdyc.jpg",
-      "rating": 8.882,
-      "voteCount": 17,
-      "ratingSource": "TMDB",
-      "genres": [
-        "Dramat",
-        "Tajemnica"
-      ],
-      "trailerYoutubeKey": "HGY8x0qy0aI",
-      "providers": [
-        "Netflix"
-      ],
-      "availabilityRegion": "PL",
-      "source": "TMDB",
-      "url": "https://www.themoviedb.org/tv/233732",
-      "vodAddedAt": null,
-      "vodAdditionVerified": false
-    },
-    {
-      "kind": "tv",
-      "tmdbId": 273801,
-      "title": "Człowieku, to jest Floryda",
-      "originalTitle": "It's Florida, Man.",
-      "description": "Serial komediowy przedstawia najdziwniejsze historie ze Słonecznego Stanu – odtworzone przez ulubionych aktorów Hollywood.",
-      "releaseDate": "2024-10-18",
-      "seasonReleaseDate": "2026-12-04",
-      "newnessDate": "2026-12-04",
-      "newnessBasis": "season_release_date",
-      "year": "2024",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/7liV6oVoHeB3r2yJNzIwyRUAvF2.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/7liV6oVoHeB3r2yJNzIwyRUAvF2.jpg",
-      "rating": 5.5,
-      "voteCount": 24,
-      "ratingSource": "TMDB",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ],
-      "trailerYoutubeKey": "TAkBkyTA5Eo",
-      "providers": [
-        "HBO Max"
-      ],
-      "availabilityRegion": "PL",
-      "source": "TMDB",
-      "url": "https://www.themoviedb.org/tv/273801",
-      "vodAddedAt": null,
-      "vodAdditionVerified": false
-    },
-    {
-      "kind": "tv",
-      "tmdbId": 281722,
-      "title": "O Saathi Re: Kształt pożądania",
-      "originalTitle": "ओ साथी रे",
-      "description": "Gdy Karan dowiaduje się, że jego żona, Roshni, ma romans, postanawia zrobić wszystko, aby ją uszczęśliwić — chociaż zaczyna go to niszczyć od środka.",
-      "releaseDate": "2026-12-04",
-      "seasonReleaseDate": "2026-12-04",
-      "newnessDate": "2026-12-04",
-      "newnessBasis": "season_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/q78xp8RCNfotnRUWPCG4PcJ7Onl.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/q78xp8RCNfotnRUWPCG4PcJ7Onl.jpg",
-      "rating": 3.7,
-      "voteCount": 3,
-      "ratingSource": "TMDB",
-      "genres": [
-        "Dramat"
-      ],
-      "trailerYoutubeKey": "ONcwarkfq90",
-      "providers": [
-        "Netflix"
-      ],
-      "availabilityRegion": "PL",
-      "source": "TMDB",
-      "url": "https://www.themoviedb.org/tv/281722",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     }
@@ -2926,8 +2809,8 @@
     {
       "kind": "movie",
       "tmdbId": 1843733,
-      "title": "The King's Trust",
-      "originalTitle": "The King's Trust",
+      "title": "The Trust",
+      "originalTitle": "The Trust",
       "description": "Aktor Idris Elba i król Karol III rozmawiają o tym, jak organizacja The King’s Trust zmienia życie młodych ludzi w Wielkiej Brytanii i poza nią – jak było i w jego przypadku",
       "releaseDate": "2026-12-26",
       "seasonReleaseDate": null,
@@ -2979,33 +2862,6 @@
       "availabilityRegion": "PL",
       "source": "TMDB",
       "url": "https://www.themoviedb.org/movie/1579433",
-      "vodAddedAt": null,
-      "vodAdditionVerified": false
-    },
-    {
-      "kind": "movie",
-      "tmdbId": 1890343,
-      "title": "NFL Netflix Gameday: Christmas, Bills vs. Broncos",
-      "originalTitle": "NFL Netflix Gameday: Christmas, Bills vs. Broncos",
-      "description": "",
-      "releaseDate": "2026-12-25",
-      "seasonReleaseDate": null,
-      "newnessDate": "2026-12-25",
-      "newnessBasis": "production_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/rhRwNSZ5I1Effuj1EvQBUoHcieM.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/rhRwNSZ5I1Effuj1EvQBUoHcieM.jpg",
-      "rating": 0.0,
-      "voteCount": 0,
-      "ratingSource": "TMDB",
-      "genres": [],
-      "trailerYoutubeKey": null,
-      "providers": [
-        "Netflix"
-      ],
-      "availabilityRegion": "PL",
-      "source": "TMDB",
-      "url": "https://www.themoviedb.org/movie/1890343",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     },
@@ -3085,7 +2941,8 @@
       "voteCount": 4,
       "ratingSource": "TMDB",
       "genres": [
-        "Muzyczny"
+        "Muzyczny",
+        "film TV"
       ],
       "trailerYoutubeKey": "LzWsCMgX6Co",
       "providers": [
@@ -3110,8 +2967,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/ztldH9GR4W9gnddTWnbf0lwPCb5.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/ztldH9GR4W9gnddTWnbf0lwPCb5.jpg",
-      "rating": 5.4,
-      "voteCount": 18,
+      "rating": 5.6,
+      "voteCount": 19,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -3169,8 +3026,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
-      "rating": 6.25,
-      "voteCount": 40,
+      "rating": 6.268,
+      "voteCount": 41,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -3199,7 +3056,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
-      "rating": 5.226,
+      "rating": 5.2,
       "voteCount": 31,
       "ratingSource": "TMDB",
       "genres": [
@@ -3317,8 +3174,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "rating": 7.64,
-      "voteCount": 114,
+      "rating": 7.667,
+      "voteCount": 117,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -3433,7 +3290,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
-      "rating": 7.093,
+      "rating": 7.1,
       "voteCount": 43,
       "ratingSource": "TMDB",
       "genres": [
@@ -3481,9 +3338,9 @@
     {
       "kind": "movie",
       "tmdbId": 1822888,
-      "title": "The Chosen: The Three Kings",
+      "title": "The Chosen: Trzej Królowie",
       "originalTitle": "The Chosen: The Three Kings",
-      "description": "",
+      "description": "Trzej władcy ze Wschodu podążają za proroczą gwiazdą, aby oddać hołd królowi-dziecku, a następnie ryzykują gniew Heroda, aby go chronić.",
       "releaseDate": "2026-12-14",
       "seasonReleaseDate": null,
       "newnessDate": "2026-12-14",
@@ -3491,7 +3348,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
-      "rating": 6.722,
+      "rating": 6.7,
       "voteCount": 18,
       "ratingSource": "TMDB",
       "genres": [
@@ -3520,8 +3377,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/rJ7pQwCfPs918xwI8kOCDeh6OZh.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/rJ7pQwCfPs918xwI8kOCDeh6OZh.jpg",
-      "rating": 6.337,
-      "voteCount": 319,
+      "rating": 6.317,
+      "voteCount": 325,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia"
@@ -3549,8 +3406,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "rating": 7.774,
-      "voteCount": 492,
+      "rating": 7.763,
+      "voteCount": 504,
       "ratingSource": "TMDB",
       "genres": [
         "Tajemnica",
@@ -3579,8 +3436,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
-      "rating": 6.3,
-      "voteCount": 12,
+      "rating": 5.846,
+      "voteCount": 13,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia"
@@ -3608,8 +3465,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/fR77wa1CY29tC4OjoLfhdI8LqcM.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/fR77wa1CY29tC4OjoLfhdI8LqcM.jpg",
-      "rating": 6.154,
-      "voteCount": 78,
+      "rating": 6.163,
+      "voteCount": 80,
       "ratingSource": "TMDB",
       "genres": [
         "Akcja",
@@ -3638,8 +3495,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
-      "rating": 7.4,
-      "voteCount": 23,
+      "rating": 7.5,
+      "voteCount": 24,
       "ratingSource": "TMDB",
       "genres": [
         "Romans",
@@ -3698,8 +3555,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "rating": 6.0,
-      "voteCount": 168,
+      "rating": 6.023,
+      "voteCount": 172,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -3979,99 +3836,126 @@
       "url": "https://www.themoviedb.org/movie/1818957",
       "vodAddedAt": null,
       "vodAdditionVerified": false
-    },
+    }
+  ],
+  "series": [
     {
-      "kind": "movie",
-      "tmdbId": 940009,
-      "title": "Ray Gunn",
-      "originalTitle": "Ray Gunn",
-      "description": "W retrofuturystycznym mieście prywatny detektyw Raymond Gunn zostaje wciągnięty w sprawę, w której pojawiają się kosmici, zagadkowe morderstwo oraz gwiazda znana jako Venus Nova.",
-      "releaseDate": "2026-12-02",
-      "seasonReleaseDate": null,
-      "newnessDate": "2026-12-02",
-      "newnessBasis": "production_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/FDnz4NWOE4VIYgSqh7j9CAzFv4.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/FDnz4NWOE4VIYgSqh7j9CAzFv4.jpg",
-      "rating": 7.8,
-      "voteCount": 556,
+      "kind": "tv",
+      "tmdbId": 1549,
+      "title": "WWE Friday Night SmackDown",
+      "originalTitle": "WWE Friday Night SmackDown",
+      "description": "",
+      "releaseDate": "1999-04-29",
+      "seasonReleaseDate": "2027-01-01",
+      "newnessDate": "2027-01-01",
+      "newnessBasis": "season_release_date",
+      "year": "1999",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+      "rating": 7.4,
+      "voteCount": 199,
       "ratingSource": "TMDB",
       "genres": [
-        "Animacja",
-        "Sci-Fi"
+        "Reality"
       ],
-      "trailerYoutubeKey": "oAmCTknTA6I",
+      "trailerYoutubeKey": null,
       "providers": [
         "Netflix"
       ],
       "availabilityRegion": "PL",
       "source": "TMDB",
-      "url": "https://www.themoviedb.org/movie/940009",
+      "url": "https://www.themoviedb.org/tv/1549",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     },
     {
-      "kind": "movie",
-      "tmdbId": 1137888,
-      "title": "Facet z workiem",
-      "originalTitle": "The Man with the Bag",
-      "description": "Czerwony worek Świętego Mikołaja zostaje skradziony przez zbuntowaną i obrażoną elfkę. Boże Narodzenie staje pod znakiem zapytania. Najważniejsza noc w roku zbliża się nieubłaganie, więc Mikołaj werbuje włamywacza z listy niegrzecznych dzieci, który - z niewielką pomocą elfów i reniferów - zbiera ekipę utalentowanych złodziei, by przeprowadzić najbardziej nieoczekiwany skok w życiu.",
-      "releaseDate": "2026-12-02",
-      "seasonReleaseDate": null,
-      "newnessDate": "2026-12-02",
-      "newnessBasis": "production_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/qUnIcmPBi2p7ljaBoXqftsslbti.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/qUnIcmPBi2p7ljaBoXqftsslbti.jpg",
-      "rating": 6.421,
-      "voteCount": 605,
+      "kind": "tv",
+      "tmdbId": 217745,
+      "title": "LOL : Qui rira le dernier ?",
+      "originalTitle": "LOL : Qui rira le dernier ?",
+      "description": "",
+      "releaseDate": "2023-01-05",
+      "seasonReleaseDate": "2027-01-01",
+      "newnessDate": "2027-01-01",
+      "newnessBasis": "season_release_date",
+      "year": "2023",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/fEjDxv11H3miUB2Q9nJJiuYbV8G.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/fEjDxv11H3miUB2Q9nJJiuYbV8G.jpg",
+      "rating": 6.2,
+      "voteCount": 8,
       "ratingSource": "TMDB",
       "genres": [
-        "Familijny",
+        "Reality",
         "Komedia"
       ],
-      "trailerYoutubeKey": "JfZ7rKknJBo",
+      "trailerYoutubeKey": null,
       "providers": [
         "Prime Video"
       ],
       "availabilityRegion": "PL",
       "source": "TMDB",
-      "url": "https://www.themoviedb.org/movie/1137888",
+      "url": "https://www.themoviedb.org/tv/217745",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     },
     {
-      "kind": "movie",
-      "tmdbId": 1588626,
-      "title": "Miłość na święta",
-      "originalTitle": "In a Holidaze",
-      "description": "Święta to najcudowniejszy czas w roku... ale nie dla Maelyn Jones. Mieszka z rodzicami, nienawidzi swojej beznadziejnej pracy i właśnie popełniła romantyczną gafę o epickich rozmiarach. Podczas świątecznej podróży do ulubionej, zaśnieżonej chatki swojej rodziny w Utah, błaga wszechświat, aby pomógł jej odnaleźć szczęście, co skutkuje świąteczną pętlą czasu, z której nie może się wydostać.",
-      "releaseDate": "2026-12-02",
-      "seasonReleaseDate": null,
-      "newnessDate": "2026-12-02",
-      "newnessBasis": "production_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
-      "rating": 5.985,
-      "voteCount": 204,
+      "kind": "tv",
+      "tmdbId": 243200,
+      "title": "Zwierz",
+      "originalTitle": "Animal",
+      "description": "Spłukany weterynarz Antón zaczyna pracę w ekskluzywnym sklepie zoologicznym. Czy dogadzając rozpieszczonym psiaczkom, nie zatęskni za leczeniem wiejskich zwierząt?",
+      "releaseDate": "2025-10-03",
+      "seasonReleaseDate": "2027-01-01",
+      "newnessDate": "2027-01-01",
+      "newnessBasis": "season_release_date",
+      "year": "2025",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/pbEq1EDqkciA3DR2UIh31NJi7A8.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/pbEq1EDqkciA3DR2UIh31NJi7A8.jpg",
+      "rating": 6.682,
+      "voteCount": 66,
       "ratingSource": "TMDB",
       "genres": [
-        "Romans",
         "Komedia"
       ],
-      "trailerYoutubeKey": "5f1H5Rk9l4o",
+      "trailerYoutubeKey": "UQI8Ac7OJEA",
       "providers": [
         "Netflix"
       ],
       "availabilityRegion": "PL",
       "source": "TMDB",
-      "url": "https://www.themoviedb.org/movie/1588626",
+      "url": "https://www.themoviedb.org/tv/243200",
       "vodAddedAt": null,
       "vodAdditionVerified": false
-    }
-  ],
-  "series": [
+    },
+    {
+      "kind": "tv",
+      "tmdbId": 286867,
+      "title": "Too Hot to handle: Włochy",
+      "originalTitle": "Too Hot to Handle: Italia",
+      "description": "Grupa atrakcyjnych Włochów trafia do raju, gdzie czekają na nich imprezy i romanse. Ale by wygrać 100 000 euro, muszą się obyć bez tego, co lubią najbardziej",
+      "releaseDate": "2025-07-18",
+      "seasonReleaseDate": "2027-01-01",
+      "newnessDate": "2027-01-01",
+      "newnessBasis": "season_release_date",
+      "year": "2025",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/9lwOrrrKoj9aGQmWzih1C8XRk1B.jpg",
+      "artworkUrl": "https://image.tmdb.org/t/p/w780/9lwOrrrKoj9aGQmWzih1C8XRk1B.jpg",
+      "rating": 7.2,
+      "voteCount": 14,
+      "ratingSource": "TMDB",
+      "genres": [
+        "Reality"
+      ],
+      "trailerYoutubeKey": "ySuH9sAsVLA",
+      "providers": [
+        "Netflix"
+      ],
+      "availabilityRegion": "PL",
+      "source": "TMDB",
+      "url": "https://www.themoviedb.org/tv/286867",
+      "vodAddedAt": null,
+      "vodAdditionVerified": false
+    },
     {
       "kind": "tv",
       "tmdbId": 61833,
@@ -4261,8 +4145,8 @@
       "year": "2025",
       "posterUrl": "https://image.tmdb.org/t/p/w500/dJDrH6O8ei4Sw4YFgIqmkGnjKre.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/dJDrH6O8ei4Sw4YFgIqmkGnjKre.jpg",
-      "rating": 6.6,
-      "voteCount": 159,
+      "rating": 6.666,
+      "voteCount": 160,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -4309,35 +4193,6 @@
     },
     {
       "kind": "tv",
-      "tmdbId": 339979,
-      "title": "Fixer Upper: Chip Bought a Mansion",
-      "originalTitle": "Fixer Upper: Chip Bought a Mansion",
-      "description": "",
-      "releaseDate": "2026-12-27",
-      "seasonReleaseDate": "2026-12-27",
-      "newnessDate": "2026-12-27",
-      "newnessBasis": "season_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/g876FH5fHz3aRBOpmpixZm0KRzJ.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/g876FH5fHz3aRBOpmpixZm0KRzJ.jpg",
-      "rating": 0.0,
-      "voteCount": 0,
-      "ratingSource": "TMDB",
-      "genres": [
-        "Reality"
-      ],
-      "trailerYoutubeKey": null,
-      "providers": [
-        "HBO Max"
-      ],
-      "availabilityRegion": "PL",
-      "source": "TMDB",
-      "url": "https://www.themoviedb.org/tv/339979",
-      "vodAddedAt": null,
-      "vodAdditionVerified": false
-    },
-    {
-      "kind": "tv",
       "tmdbId": 343816,
       "title": "Animal Oddballs",
       "originalTitle": "Animal Oddballs",
@@ -4378,8 +4233,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/hVEhaKM9YBFqGfTILskAM9hYai5.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/hVEhaKM9YBFqGfTILskAM9hYai5.jpg",
-      "rating": 7.9,
-      "voteCount": 411,
+      "rating": 7.883,
+      "voteCount": 418,
       "ratingSource": "TMDB",
       "genres": [
         "Sci-Fi & Fantasy",
@@ -4408,8 +4263,8 @@
       "year": "2020",
       "posterUrl": "https://image.tmdb.org/t/p/w500/4aPapeN3nuCw4scCycKLgeL9NDg.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/4aPapeN3nuCw4scCycKLgeL9NDg.jpg",
-      "rating": 7.515,
-      "voteCount": 1650,
+      "rating": 7.5,
+      "voteCount": 1652,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -4498,8 +4353,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "rating": 8.3,
-      "voteCount": 36,
+      "rating": 8.324,
+      "voteCount": 37,
       "ratingSource": "TMDB",
       "genres": [
         "Kryminał",
@@ -4646,8 +4501,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
-      "rating": 7.0,
-      "voteCount": 2,
+      "rating": 8.0,
+      "voteCount": 3,
       "ratingSource": "TMDB",
       "genres": [
         "Reality"
@@ -4852,8 +4707,8 @@
       "year": "2024",
       "posterUrl": "https://image.tmdb.org/t/p/w500/4gGZaohnqkR3WoHQXNq6Dfw9qfI.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/4gGZaohnqkR3WoHQXNq6Dfw9qfI.jpg",
-      "rating": 7.3,
-      "voteCount": 275,
+      "rating": 7.232,
+      "voteCount": 276,
       "ratingSource": "TMDB",
       "genres": [
         "Reality"
@@ -5027,7 +4882,7 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-      "rating": 8.065,
+      "rating": 8.032,
       "voteCount": 31,
       "ratingSource": "TMDB",
       "genres": [
@@ -5085,8 +4940,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-      "rating": 7.0,
-      "voteCount": 42,
+      "rating": 6.953,
+      "voteCount": 43,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -5173,8 +5028,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
-      "rating": 5.9,
-      "voteCount": 8,
+      "rating": 6.167,
+      "voteCount": 9,
       "ratingSource": "TMDB",
       "genres": [
         "Dokumentalny"
@@ -5202,7 +5057,7 @@
       "year": "2024",
       "posterUrl": "https://image.tmdb.org/t/p/w500/h1X7VtPppkZpx7eLeyyHpacaDo8.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/h1X7VtPppkZpx7eLeyyHpacaDo8.jpg",
-      "rating": 8.3,
+      "rating": 8.268,
       "voteCount": 713,
       "ratingSource": "TMDB",
       "genres": [
@@ -5350,8 +5205,8 @@
       "year": "2021",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wNHmsspHALZ7D9FVdGQU4sxaq85.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/wNHmsspHALZ7D9FVdGQU4sxaq85.jpg",
-      "rating": 8.4,
-      "voteCount": 2417,
+      "rating": 8.388,
+      "voteCount": 2421,
       "ratingSource": "TMDB",
       "genres": [
         "Komedia",
@@ -5438,8 +5293,8 @@
       "year": "2016",
       "posterUrl": "https://image.tmdb.org/t/p/w500/8H5TV9LPFcLMmqfhJVG2VS8r7v6.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/8H5TV9LPFcLMmqfhJVG2VS8r7v6.jpg",
-      "rating": 8.1,
-      "voteCount": 222,
+      "rating": 8.11,
+      "voteCount": 223,
       "ratingSource": "TMDB",
       "genres": [
         "Kryminał",
@@ -5643,8 +5498,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/k6AVxnH85VC2EpAYfl1fMC8A2yl.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/k6AVxnH85VC2EpAYfl1fMC8A2yl.jpg",
-      "rating": 6.9,
-      "voteCount": 9,
+      "rating": 7.0,
+      "voteCount": 10,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat",
@@ -5673,8 +5528,8 @@
       "year": "2026",
       "posterUrl": "https://image.tmdb.org/t/p/w500/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
       "artworkUrl": "https://image.tmdb.org/t/p/w780/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
-      "rating": 7.5,
-      "voteCount": 4,
+      "rating": 8.0,
+      "voteCount": 5,
       "ratingSource": "TMDB",
       "genres": [
         "Dramat"
@@ -5745,95 +5600,6 @@
       "availabilityRegion": "PL",
       "source": "TMDB",
       "url": "https://www.themoviedb.org/tv/157061",
-      "vodAddedAt": null,
-      "vodAdditionVerified": false
-    },
-    {
-      "kind": "tv",
-      "tmdbId": 233732,
-      "title": "Cała miłość naszych serc",
-      "originalTitle": "Jo Bachay Hain Sang Samait Lo",
-      "description": "Trzy pokolenia par, których szczęście determinują przeszłe wybory, szukają miłości, rozwiązują problemy małżeńskie i konfrontują się z oczekiwaniami najbliższych.",
-      "releaseDate": "2026-12-04",
-      "seasonReleaseDate": "2026-12-04",
-      "newnessDate": "2026-12-04",
-      "newnessBasis": "season_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/4s67urgzQmFGt1h09m9slwLzdyc.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/4s67urgzQmFGt1h09m9slwLzdyc.jpg",
-      "rating": 8.882,
-      "voteCount": 17,
-      "ratingSource": "TMDB",
-      "genres": [
-        "Dramat",
-        "Tajemnica"
-      ],
-      "trailerYoutubeKey": "HGY8x0qy0aI",
-      "providers": [
-        "Netflix"
-      ],
-      "availabilityRegion": "PL",
-      "source": "TMDB",
-      "url": "https://www.themoviedb.org/tv/233732",
-      "vodAddedAt": null,
-      "vodAdditionVerified": false
-    },
-    {
-      "kind": "tv",
-      "tmdbId": 273801,
-      "title": "Człowieku, to jest Floryda",
-      "originalTitle": "It's Florida, Man.",
-      "description": "Serial komediowy przedstawia najdziwniejsze historie ze Słonecznego Stanu – odtworzone przez ulubionych aktorów Hollywood.",
-      "releaseDate": "2024-10-18",
-      "seasonReleaseDate": "2026-12-04",
-      "newnessDate": "2026-12-04",
-      "newnessBasis": "season_release_date",
-      "year": "2024",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/7liV6oVoHeB3r2yJNzIwyRUAvF2.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/7liV6oVoHeB3r2yJNzIwyRUAvF2.jpg",
-      "rating": 5.5,
-      "voteCount": 24,
-      "ratingSource": "TMDB",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ],
-      "trailerYoutubeKey": "TAkBkyTA5Eo",
-      "providers": [
-        "HBO Max"
-      ],
-      "availabilityRegion": "PL",
-      "source": "TMDB",
-      "url": "https://www.themoviedb.org/tv/273801",
-      "vodAddedAt": null,
-      "vodAdditionVerified": false
-    },
-    {
-      "kind": "tv",
-      "tmdbId": 281722,
-      "title": "O Saathi Re: Kształt pożądania",
-      "originalTitle": "ओ साथी रे",
-      "description": "Gdy Karan dowiaduje się, że jego żona, Roshni, ma romans, postanawia zrobić wszystko, aby ją uszczęśliwić — chociaż zaczyna go to niszczyć od środka.",
-      "releaseDate": "2026-12-04",
-      "seasonReleaseDate": "2026-12-04",
-      "newnessDate": "2026-12-04",
-      "newnessBasis": "season_release_date",
-      "year": "2026",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/q78xp8RCNfotnRUWPCG4PcJ7Onl.jpg",
-      "artworkUrl": "https://image.tmdb.org/t/p/w780/q78xp8RCNfotnRUWPCG4PcJ7Onl.jpg",
-      "rating": 3.7,
-      "voteCount": 3,
-      "ratingSource": "TMDB",
-      "genres": [
-        "Dramat"
-      ],
-      "trailerYoutubeKey": "ONcwarkfq90",
-      "providers": [
-        "Netflix"
-      ],
-      "availabilityRegion": "PL",
-      "source": "TMDB",
-      "url": "https://www.themoviedb.org/tv/281722",
       "vodAddedAt": null,
       "vodAdditionVerified": false
     }
